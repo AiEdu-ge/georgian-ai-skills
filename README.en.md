@@ -8,7 +8,7 @@ Ready-to-use instructions for working with AI assistants (Claude, ChatGPT, Gemin
 
 | Folder | What it is |
 |---|---|
-| [`prompts/`](prompts/) | Copy-and-paste prompts in Georgian, grouped by profession |
+| [`prompts/`](prompts/) | Copy-and-paste prompts in Georgian for 9 professions: teachers, professors, students and pupils, researchers, journalists, lawyers, public servants, economists, business managers |
 | [`skills/`](skills/) | Agent skills following the open Agent Skills standard (`SKILL.md`) |
 | [`guides/`](guides/) | Short guides: using prompts, installing skills, privacy and safety |
 
